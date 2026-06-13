@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>total and percentage</h1>
+    <label for="">marathi</label>
+    <input id="mar" type="number">
+    <br><br>
+
+    <label for="">english</label>
+    <input id="eng" type="number">
+    <br><br>
+
+    <label for="">hindi</label>
+    <input id="hin" type="number">
+    <br><br>
+
+    <button onclick="subject()">click</button>
+
+    <h1 id="out">output</h1>
+
+    <script>
+        function subject(){
+            let marathi = parseInt(document.getElementById("mar").value);
+            let english = parseInt(document.getElementById("eng").value);
+            let hindi   =   parseInt(document.getElementById("hin").value);
+
+            let total = marathi + english + hindi;
+            console.log(total)
+
+            let per = (marathi + english + hindi)/3;
+            console.log(per)
+
+            
+            document.getElementById("out").innerHTML = "total=" +total + "<br> per=" +per+"%";
+
+            
+        }
+    </script>
+</body>
+</html>

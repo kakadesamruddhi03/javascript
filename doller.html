@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1> doller to rs</h1>
+    <label for="">doller</label>
+    <input id="dol" type="number">
+    <br><br>
+
+    <button onclick="convert()">click</button>
+
+    <h1 id="out">output</h1>
+
+    <script>
+        function convert(){
+            let doller = parseInt(document.getElementById("dol").value);
+            let rs = doller*85;
+            console.log(rs)
+
+            document.getElementById("out").innerHTML = rs;
+        };
+    </script>
+
+</body>
+</html>

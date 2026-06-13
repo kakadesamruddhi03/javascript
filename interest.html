@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>simple Interest</h1>
+    <label for="">principle:</label>
+    <input id="pri" type="number">
+    <br><br>
+
+    <label for=""> Rate:</label>
+    <input id="ra" type="number">
+    <br><br>
+
+    <label for="">Time:</label>
+    <input id="ti" type="number">
+    <br><br>
+
+    <button onclick=" simple()">click</button>
+
+    <h1 id="out">output</h1>
+
+    <script>
+        function simple(){
+            let principle = parseInt(document.getElementById("pri").value);
+            let  Rate = parseInt(document.getElementById("ra").value);
+            let Time = parseInt(document.getElementById("ti").value);
+
+            let si = (principle*Rate*Time)/100;
+            console.log(si)
+
+            document.getElementById("out").innerHTML = si;
+
+        };
+    </script>
+</body>
+</html>

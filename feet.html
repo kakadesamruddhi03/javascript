@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1> byte to bit</h1>
+    <label for="">feet</label>
+    <input id="fee" type="number">
+    <br><br>
+
+    <button onclick="convert()">click</button>
+
+    <h1 id="out">output</h1>
+
+    <script>
+        function convert(){
+            let feet = parseInt(document.getElementById("fee").value);
+            let inch = feet*12;
+            console.log(inch)
+
+            document.getElementById("out").innerHTML = inch;
+        };
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>even odd</h1>
+    <label for="">num</label>
+    <input id="num" type="number">
+    <br><br>
+
+    <button onclick="check()">click</button>
+
+    <h1 id="out">output</h1>
+
+
+    <script>
+        function check(){
+            let num = parseInt(document.getElementById("num").value);
+        if(num % 2==0)
+    {
+        document.getElementById("out").innerHTML = "even number";
+    }
+    else
+    {
+        document.getElementById("out").innerHTML = "odd number";
+    }
+        };
+
+        
+
+    </script>
+</body>
+</html>

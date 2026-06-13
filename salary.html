@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Net Salary</h1>
+    <label for="">house</label>
+    <input id="hra" type="number">
+    <br><br>
+
+    <label for="">dearness</label>
+    <input id="da" type="number">
+    <br><br>
+
+    <label for="">fund</label>
+    <input id="pf" type="number">
+    <br><br>
+
+    <button onclick="salary()">click</button>
+
+    <h1 id="out">output</h1>
+
+    <script>
+        function salary(){
+            
+            let house = parseInt(document.getElementById("hra").value);
+            let dearness = parseInt(document.getElementById("da").value);
+            let fund = parseInt(document.getElementById("pf").value);
+
+            let net = house + dearness - fund;
+            console.log(net)
+
+            document.getElementById("out").innerHTML = net;
+        }
+    </script>
+</body>
+</html>

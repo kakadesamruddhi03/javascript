@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>area of triangle</h1>
+    <label for="">breadth</label>
+    <input id="br" type="number">
+    <br><br>
+
+    <label for="">height</label>
+    <input id="he" type="number">
+    <br><br>
+
+
+    <button onclick="triangle()">click</button>
+
+    <h1 id="out">output</h1>
+
+    <script>
+        function triangle(){
+            let breadth = parseInt(document.getElementById("br").value);
+            let height = parseInt(document.getElementById("he").value);
+            let area = (breadth * height)/2;
+            console.log(area)
+
+            document.getElementById("out").innerHTML = area;
+        }
+    </script>
+</body>
+</html>

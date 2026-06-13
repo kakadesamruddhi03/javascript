@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Pass or Fail</h1>
+    <label for="">percentage</label>
+    <input id="per" type="number">
+    <br><br>
+
+    <button onclick="check()">click</button>
+
+    <h1 id="out">output</h1>
+
+    <script>
+        function check(){
+            let percentage = parseInt(document.getElementById("per").value);
+
+            if( percentage >= 35 && percentage <=100){
+                 document.getElementById("out").innerHTML = "Pass";
+            }
+            else{
+                document.getElementById("out").innerHTML = "Fail";
+            }
+        };
+    </script>
+</body>
+</html>

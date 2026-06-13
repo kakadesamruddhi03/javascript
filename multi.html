@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>multiplication</h1>
+    <label for="">num1:</label>
+    <input id="n1" type="number">
+    <br><br>
+
+    <label for="">num2:</label>
+    <input id="n2" type="number">
+    <br><br>
+
+    <button onclick=" multi()">click</button>
+
+    <h1 id="mul">output</h1>
+    <script>
+
+        function multi(){
+            let num1 = parseInt(document.getElementById("n1").value);
+            let num2 = parseInt(document.getElementById("n2").value);
+            let multiplication = num1 * num2;
+            console.log("multiplication")
+
+            document.getElementById("mul").innerHTML = multiplication;
+        }
+    </script>
+</body>
+</html>
